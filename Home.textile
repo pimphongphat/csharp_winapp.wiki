@@ -9,3 +9,5 @@ Welcome to the csharp_winapp wiki!
 4.ทำการ Query ข้อมูลจาก Database
 
 5.เขียนโค้ด C# Win Apps ส่วนงาน CURD
+
+6.ขั้นสูงใช้ LINQ
