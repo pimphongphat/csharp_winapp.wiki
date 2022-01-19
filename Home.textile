@@ -7,3 +7,5 @@ Welcome to the csharp_winapp wiki!
 3.สร้าง Database จากการเขียนโค้ดใน VS2019 (Install SQL Server Developer Edition/Create SQL Project ใน VS2019 Community Edition/Deploy)
 
 4.ทำการ Query ข้อมูลจาก Database
+
+5.เขียนโค้ด C# Win Apps ส่วนงาน CURD
